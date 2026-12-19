@@ -1,8 +1,8 @@
-Rust CLI Games Library
+# Rust CLI Games Library
 
 A lightweight, cross-platform terminal arcade built in Rust using crossterm and rand. It bundles six classic games behind an interactive keyboard-driven launcher menu with zero external assets required.
 
-Included Games
+## Included Games
 
 • Snake: Classic grid movement with growing tail mechanics and random food spawning.
 • Dodger: Real-time reflex game where you dodge falling obstacles as your score climbs.
@@ -19,10 +19,10 @@ Prerequisites
 Quick Start
 
 1. Clone the repository:bash
-git clone https://github.com<your-username>/cli-games.git
+git clone https://github.com/lirantul123/rust-cli-games
 cd cli-games
 Use code with caution.
-2. Run the library:bash
+3. Run the library:bash
 cargo run --release
 Use code with caution.
 
